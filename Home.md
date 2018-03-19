@@ -1,0 +1,1 @@
+''Como que você vai entrar numa Lua? Se ela é redonda e não tem porta !?'' - Um maluco ai
